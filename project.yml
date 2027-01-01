@@ -31,3 +31,12 @@ targets:
         SWIFT_VERSION: "5.9"
         TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: "NO"
+schemes:
+  WeatherGlass:
+    build:
+      targets:
+        WeatherGlass: all
+    run:
+      config: Release
+    archive:
+      config: Release
