@@ -1,0 +1,33 @@
+name: WeatherGlass
+options:
+  bundleIdPrefix: com.weatherglass
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+targets:
+  WeatherGlass:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: WeatherGlass
+        excludes:
+          - Info.plist
+    info:
+      path: WeatherGlass/Info.plist
+      properties:
+        CFBundleDisplayName: 琉璃天气
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        NSLocationWhenInUseUsageDescription: 需要定位来获取你所在位置的天气。
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.weatherglass.app
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: "NO"
