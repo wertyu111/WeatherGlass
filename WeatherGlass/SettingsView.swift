@@ -46,7 +46,7 @@ struct SettingsView: View {
                     Button("完成") {
                         UserDefaults.standard.set(baseURL.trimmingCharacters(in: .whitespacesAndNewlines), forKey: "aiBaseURL")
                         UserDefaults.standard.set(model.trimmingCharacters(in: .whitespacesAndNewlines), forKey: "aiModel")
-                        Keychain.save(apiKey.trimmingCharacters(in: .whitespacesAndNewlines), forKey: "aiKey")
+                        Keychain.save(apiKey.trimmingCharacters(in: .whitespacesAndNewlines), for: "aiKey")
                         dismiss()
                     }
                     .tint(.white)
